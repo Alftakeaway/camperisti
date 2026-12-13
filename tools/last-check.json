@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "ok": 53,
   "ko": 7,
   "bad": [
-    "cam-05 Bacoli https://www.instagram.com/ifondidibaia/ (http 429)",
+    "cam-02 Caserta - San Leucio https://www.laghiandaia.info/home/ (http 0)",
     "laz-07 Viterbo https://agricampeggiolabiososta.com/ (http 403)",
-    "laz-10 Sutri https://instagram.com/countrybar_agriturismo_gentile (http 429)",
+    "laz-11 Orte https://www.sosta-camper-orte.it/ (http 0)",
     "laz-13 Sabaudia http://www.agriturismomizzon.com (http 403)",
     "sar-09 Sant'Antioco Cala Sapone https://www.camping-tonnara.it (http 0)",
     "sar-11 Sant'Anna Arresi http://www.agricampingruscello.it (http 0)",
