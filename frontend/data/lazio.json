@@ -160,11 +160,11 @@
     "verificato": "2026-12-16",
     "note": "80mq ombreggiate, solo carico 12€",
     "fonte": "https://agricampeggiolabiososta.com/",
-    "stato": "da riconfermare",
+    "stato": "verificato",
     "stagione": null,
     "tel": "+39 375 6351697",
     "sito": "https://agricampeggiolabiososta.com/",
-    "sitoOk": false
+    "sitoOk": true
   },
   {
     "id": "laz-08",
