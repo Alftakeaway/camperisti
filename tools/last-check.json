@@ -1,9 +1,8 @@
 {
-  "date": "2026-12-16",
-  "ok": 54,
-  "ko": 6,
+  "date": "2026-12-17",
+  "ok": 55,
+  "ko": 5,
   "bad": [
-    "cam-13 Capaccio-Paestum https://www.villaggionettuno.com/ (http 0)",
     "laz-13 Sabaudia http://www.agriturismomizzon.com (http 403)",
     "sar-09 Sant'Antioco Cala Sapone https://www.camping-tonnara.it (http 0)",
     "sar-11 Sant'Anna Arresi http://www.agricampingruscello.it (http 0)",
