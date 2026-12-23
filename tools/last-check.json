@@ -1,16 +1,14 @@
 {
-  "date": "2026-12-22",
-  "ok": 51,
-  "ko": 9,
+  "date": "2026-12-23",
+  "ok": 53,
+  "ko": 7,
   "bad": [
     "cam-02 Caserta - San Leucio https://www.laghiandaia.info/home/ (http 0)",
     "laz-13 Sabaudia http://www.agriturismomizzon.com (http 403)",
-    "sar-06 Bari Sardo https://www.campingtorredibarisardo.com/ (http 0)",
     "sar-08 Loiri Porto S.Paolo https://www.camping-tavolara.it (http 403)",
     "sar-09 Sant'Antioco Cala Sapone https://www.camping-tonnara.it (http 0)",
     "sar-11 Sant'Anna Arresi http://www.agricampingruscello.it (http 0)",
     "sic-07 Castiglione di Sicilia https://www.etnawineagriturismo.it/en/agricamper.html (http 0)",
-    "sic-09 Giardini Naxos http://www.parkinglagani.it (http 0)",
     "sic-13 S.Croce Camerina https://www.campingluminoso.com (http 403)"
   ]
 }
