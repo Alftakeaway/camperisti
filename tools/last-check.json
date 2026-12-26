@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-25",
-  "ok": 52,
-  "ko": 8,
+  "date": "2026-12-26",
+  "ok": 51,
+  "ko": 9,
   "bad": [
     "cam-05 Bacoli https://www.instagram.com/ifondidibaia/ (http 429)",
     "laz-10 Sutri https://instagram.com/countrybar_agriturismo_gentile (http 429)",
@@ -10,6 +10,7 @@
     "sar-09 Sant'Antioco Cala Sapone https://www.camping-tonnara.it (http 0)",
     "sar-11 Sant'Anna Arresi http://www.agricampingruscello.it (http 0)",
     "sic-07 Castiglione di Sicilia https://www.etnawineagriturismo.it/en/agricamper.html (http 0)",
+    "sic-09 Giardini Naxos http://www.parkinglagani.it (http 0)",
     "sic-13 S.Croce Camerina https://www.campingluminoso.com (http 403)"
   ]
 }
